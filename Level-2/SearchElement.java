@@ -9,7 +9,7 @@ public class SearchElement {
           ans = i;
           break;
         }
-      }
+      } 
       System.out.print("The element is present in "+ans+" index");
     }
   }

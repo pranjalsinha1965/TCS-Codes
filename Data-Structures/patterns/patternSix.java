@@ -1,6 +1,5 @@
 package patterns;
 import java.util.Scanner;
-
 // Skeleton 
 public class patternSix {
     public static void main(String[] args)

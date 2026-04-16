@@ -7,7 +7,7 @@ public class SumOfNumbers {
                char s = str.charAt(i);
                if (Character.isDigit(s))
                       tempSum += s;
-               else {
+               else {   
                       sum += Integer.parseInt(tempSum);
                       tempSum = "0";
                }

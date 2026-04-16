@@ -1,14 +1,14 @@
-package DSA.src.tree;
+package DSA.src.tree; 
 public class BinaryTree
 {
-	Node root;	
+	Node root;	  
 	public void insert(int data)
 	{
 		root = insertRec(root,data);   
-//		if(root == null)
-//			root = new Node(data);
-//		else if(data < root.data)
-//			root.left.data = data;
+		// if(root == null)
+		// 	root = new Node(data);
+		// else if(data < root.data)
+		// 	root.left.data = data;
 	}
 	public Node insertRec(Node root, int data)
 	{

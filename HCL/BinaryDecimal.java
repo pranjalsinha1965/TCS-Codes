@@ -1,0 +1,28 @@
+package HCL;
+
+public class BinaryDecimal {
+    public static int binarytoDecimal(int n)
+    {
+        int num = n;
+        int dec_value = 0;
+        int base = 1;
+
+        // Initializing base
+        // value to 1 , i.e. 2^0 
+        int temp = num;
+        while(temp > 0)
+        {
+            int last_digit = temp % 10;
+            temp = temp / 10;
+            dec_value += last_digit * base;
+
+            base = base * 2;
+        }
+        return dec_value;
+    }
+    public static void main(String[] args)
+    {
+        int num = 10101001;
+        System.out.println(binarytoDecimal(num));
+    }
+}

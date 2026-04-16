@@ -8,7 +8,7 @@ public class LinkedListUse {
         Node<Integer> n2 = new Node<>(20);
         Node<Integer> n3 = new Node<>(30);
         Node<Integer> n4 = new Node<>(40);
-
+  
         // Linking the nodes
         n1.next = n2;
         System.out.println(" n1 " + n1 + " data " + n1.data + " next " + n1.next);
@@ -20,7 +20,6 @@ public class LinkedListUse {
 
         return n1;  // return head
     }
-
     public static void print(Node<Integer> head) {
         Node<Integer> temp = head;
         while (temp != null) {
@@ -29,7 +28,6 @@ public class LinkedListUse {
         }
         System.out.println();
     }
-
     public static void main(String[] args) {
         Node<Integer> head = createLinkedList();
 

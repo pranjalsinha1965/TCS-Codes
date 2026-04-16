@@ -12,3 +12,17 @@ public class LCM {
   }
 }
   
+// class Solution{
+//   public int gcd(int a, int b)
+//   {
+//     if(b == 0)
+//     {
+//       return a;
+//     }
+//     public int calculateLCM(int a, int b)
+//     {
+//       int g = gcd(a, b);
+//       return (a * b) / g;
+//     }
+//   }
+// }

@@ -3,15 +3,15 @@ import java.util.Scanner;
 public class IsoscelesTriangle {
     public static void main(String[] args)
     {
-        Scanner s = new Scanner(System.in);
-        int n = s.nextInt();
+        Scanner scanner = new Scanner(System.in);
+        int n = scanner.nextInt();
         int i = 1; 
         while(i <= n)
         {
             int spaces = 1;
             while(spaces <= n - i)
             {
-                System.out.print(" ");
+                System.out.print("\n");
                 spaces++;
             }
             int j = 1;
@@ -30,11 +30,9 @@ public class IsoscelesTriangle {
                 p--;
                 j++;
             }
-            System.out.println();
+            System.out.println("\n");
             i++;
-
         }
-        s.close();
-
+        scanner.close();
     }
 }

@@ -37,3 +37,34 @@ public class FindRoot {
              Roots(a, b, c);
         }
 }
+
+// Optimal solution using brute force approach only 
+// public class Solution{
+//     public int nthRoot(int n, int m)
+//     {
+//         int low = 1, high = m;
+//         while(low <= high)
+
+//         int mid = (low + high) / 2;
+
+//         long ans = 1;
+//         for(int i=0; i<n; i+=)
+//         {
+//             ans *= mid
+//             if(ans > m)
+//             break;
+//         }
+//         if(ans == m) return mid;
+//         if(ans < m) low = mid + 1;
+//         else high = mid - 1;
+//     }
+//     return -1;
+// }
+
+// public class Main{
+//     public static void main(String args[])
+//     {
+//         Solution obj = new Solution();
+//         int result = obj.nthRoot(3, 27);
+//     }
+// }

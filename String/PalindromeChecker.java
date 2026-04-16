@@ -1,4 +1,4 @@
-package String;
+    package String;
 public class PalindromeChecker {
     static boolean palindrome(int i, String s)
     {
@@ -13,4 +13,4 @@ public class PalindromeChecker {
     }
 }
 
-       
+    

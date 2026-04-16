@@ -36,3 +36,24 @@ public class FirstNsum{
 //         System.out.println(sum(5));
 //     }
 // }
+
+// class FirstNum{
+//   public int sumOfNaturalNumbers(int N)
+//   {
+//     if(N == 1){
+//       return 1;
+//     }
+//     return N + sumOfNaturalNumbers(N - 1);
+//   }
+// }
+
+// public class Main{
+//   public static void main(String[] args)
+//   {
+//     FirstNum obj = new FirstNum();
+//     java.util.Scanner scanner = new java.util.Scanner(System.in);
+//     int N = scanner.nextInt();
+//     System.out.println(obj.sumOfNaturalNumbers(N));
+//     scanner.close();
+//   }
+// }

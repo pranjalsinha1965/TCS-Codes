@@ -1,5 +1,7 @@
 package DSA.src.tree;
-public class TreeCode {
+import DSA.src.tree.BinaryTree;
+
+public class TreeCode  extends BinaryTree{
 
 	public static void main(String[] args) {
 		

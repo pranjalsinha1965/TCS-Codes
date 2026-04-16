@@ -3,6 +3,601 @@
   "configurations": [
     {
       "type": "java",
+      "name": "Recursion",
+      "request": "launch",
+      "mainClass": "Recursion",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "takeInput",
+      "request": "launch",
+      "mainClass": "LinkedList.takeInput",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "roughJav",
+      "request": "launch",
+      "mainClass": "roughJav",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "LinkedList",
+      "request": "launch",
+      "mainClass": "LinkedList",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "twoSortedArrays",
+      "request": "launch",
+      "mainClass": "twoSortedArrays",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "countCharacter",
+      "request": "launch",
+      "mainClass": "HCL.countCharacter",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "CheckAnagram",
+      "request": "launch",
+      "mainClass": "HCL.CheckAnagram",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "rougJava",
+      "request": "launch",
+      "mainClass": "rougJava",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "ArraySum",
+      "request": "launch",
+      "mainClass": "HCL.ArraySum",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "roughJava",
+      "request": "launch",
+      "mainClass": "roughJava",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "WeatherApp",
+      "request": "launch",
+      "mainClass": "Advanced.WeatherApp",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "LinkedListUse",
+      "request": "launch",
+      "mainClass": "LinkedList.LinkedListUse",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "LinkedListCode",
+      "request": "launch",
+      "mainClass": "DSA.src.linkedlist.LinkedListCode",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "SecondLargest",
+      "request": "launch",
+      "mainClass": "Cognizant.SecondLargest",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "reversedLinked",
+      "request": "launch",
+      "mainClass": "reversedLinked",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "subsetProblem",
+      "request": "launch",
+      "mainClass": "Wipro.subsetProblem",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "knapsack",
+      "request": "launch",
+      "mainClass": "Wipro.knapsack",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "RecursiveBinarySearchAlgorithm",
+      "request": "launch",
+      "mainClass": "Wipro.BinarySearchAlgorithm.RecursiveBinarySearchAlgorithm",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "RecursiveBinarySearchAlogrithm",
+      "request": "launch",
+      "mainClass": "Wipro.BinarySearchAlgorithm.RecursiveBinarySearchAlogrithm",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "IterativeBinarySearchAlgorithm",
+      "request": "launch",
+      "mainClass": "Wipro.BinarySearchAlgorithm.IterativeBinarySearchAlgorithm",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "problemFour",
+      "request": "launch",
+      "mainClass": "Infosys.Interview.problemFour",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "BalancedParenthesis",
+      "request": "launch",
+      "mainClass": "BalancedParenthesis",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "balancedParenthesis",
+      "request": "launch",
+      "mainClass": "balancedParenthesis",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "BFSDisconnected",
+      "request": "launch",
+      "mainClass": "BFSDisconnected",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "BFS",
+      "request": "launch",
+      "mainClass": "BFS",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "TreeDepth",
+      "request": "launch",
+      "mainClass": "TreeDepth",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "ReversingLinkedList",
+      "request": "launch",
+      "mainClass": "ReversingLinkedList",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "smallestPositive",
+      "request": "launch",
+      "mainClass": "smallestPositive",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "NonRepeatingCharacters",
+      "request": "launch",
+      "mainClass": "NonRepeatingCharacters",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "sumSubset",
+      "request": "launch",
+      "mainClass": "sumSubset",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "IdenticalTrees",
+      "request": "launch",
+      "mainClass": "IdenticalTrees",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "DeletionsPalindrome",
+      "request": "launch",
+      "mainClass": "DeletionsPalindrome",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "NextGreaterElement",
+      "request": "launch",
+      "mainClass": "NextGreaterElement",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "PythagoreanTriplet",
+      "request": "launch",
+      "mainClass": "PythagoreanTriplet",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "MaximumProduct",
+      "request": "launch",
+      "mainClass": "MaximumProduct",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "toggleChar",
+      "request": "launch",
+      "mainClass": "toggleChar",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "CamelCase",
+      "request": "launch",
+      "mainClass": "CamelCase",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "PowerCalculation",
+      "request": "launch",
+      "mainClass": "PowerCalculation",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "sumDivisors",
+      "request": "launch",
+      "mainClass": "sumDivisors",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "SortedMedian",
+      "request": "launch",
+      "mainClass": "Cognizant.SortedMedian",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "reversedLinked",
+      "request": "launch",
+      "mainClass": "Cognizant.reversedLinked",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "twoSortedArrays",
+      "request": "launch",
+      "mainClass": "Cognizant.twoSortedArrays",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "DuplicateElements",
+      "request": "launch",
+      "mainClass": "Cognizant.DuplicateElements",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "MissingNumber",
+      "request": "launch",
+      "mainClass": "Cognizant.MissingNumber",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "ReverseString",
+      "request": "launch",
+      "mainClass": "Cognizant.ReverseString",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "MatrixSpiralForm",
+      "request": "launch",
+      "mainClass": "IBM.MatrixSpiralForm",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "CallableVsRunnable",
+      "request": "launch",
+      "mainClass": "IBM.CallableVsRunnable",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "CallableFuture",
+      "request": "launch",
+      "mainClass": "IBM.CallableFuture",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "DatabaseTransactionSimulation",
+      "request": "launch",
+      "mainClass": "IBM.DatabaseTransactionSimulation",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "MyHashMap",
+      "request": "launch",
+      "mainClass": "IBM.MyHashMap",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "TraversalHashMap",
+      "request": "launch",
+      "mainClass": "IBM.TraversalHashMap",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "WeatherApp",
+      "request": "launch",
+      "mainClass": "IBM.WeatherApp",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "Singleton",
+      "request": "launch",
+      "mainClass": "IBM.Singleton",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "BillPughSingleton",
+      "request": "launch",
+      "mainClass": "IBM.BillPughSingleton",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "LRUCache",
+      "request": "launch",
+      "mainClass": "IBM.LRUCache",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "RotateMatrix",
+      "request": "launch",
+      "mainClass": "IBM.RotateMatrix",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "MergeSortedArray",
+      "request": "launch",
+      "mainClass": "IBM.MergeSortedArray",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "GfG",
+      "request": "launch",
+      "mainClass": "IBM.GfG",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "MissingNumber",
+      "request": "launch",
+      "mainClass": "IBM.MissingNumber",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "ThreadPoolDemo",
+      "request": "launch",
+      "mainClass": "IBM.ThreadPoolDemo",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "RLinkedList",
+      "request": "launch",
+      "mainClass": "IBM.RLinkedList",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "AnagramCheck",
+      "request": "launch",
+      "mainClass": "IBM.AnagramCheck",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "SuperThisDerived",
+      "request": "launch",
+      "mainClass": "IBM.SuperThisDerived",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "LinkedList",
+      "request": "launch",
+      "mainClass": "IBM.LinkedList",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "FunctionalInterface",
+      "request": "launch",
+      "mainClass": "IBM.FunctionalInterface",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "SynchronizedCounterDemo",
+      "request": "launch",
+      "mainClass": "IBM.SynchronizedCounterDemo",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "DeadlockSimulation",
+      "request": "launch",
+      "mainClass": "IBM.DeadlockSimulation",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "ThreadExecution",
+      "request": "launch",
+      "mainClass": "IBM.ThreadExecution",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "LongestSubstring",
+      "request": "launch",
+      "mainClass": "IBM.LongestSubstring",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "removeIntegers",
+      "request": "launch",
+      "mainClass": "IBM.removeIntegers",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "Queue$myQueue",
+      "request": "launch",
+      "mainClass": "IBM.Queue$myQueue",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "SingletonDemo",
+      "request": "launch",
+      "mainClass": "IBM.SingletonDemo",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "SecondLargestElement",
+      "request": "launch",
+      "mainClass": "IBM.SecondLargestElement",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "CustomHashTable",
+      "request": "launch",
+      "mainClass": "IBM.CustomHashTable",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "DeepcopyDemo",
+      "request": "launch",
+      "mainClass": "IBM.DeepcopyDemo",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "MethodOverloadingDemo",
+      "request": "launch",
+      "mainClass": "IBM.MethodOverloadingDemo",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "StringComparison",
+      "request": "launch",
+      "mainClass": "IBM.StringComparison",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "StaticMethod",
+      "request": "launch",
+      "mainClass": "IBM.StaticMethod",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "Prime",
+      "request": "launch",
+      "mainClass": "IBM.Prime",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "PalindromeCheck",
+      "request": "launch",
+      "mainClass": "IBM.PalindromeCheck",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "RemoveDupliactes",
+      "request": "launch",
+      "mainClass": "HCL.RemoveDupliactes",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "RotateArray",
+      "request": "launch",
+      "mainClass": "HCL.RotateArray",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "NonrepeatingCharacter",
+      "request": "launch",
+      "mainClass": "HCL.NonrepeatingCharacter",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "SmallestSubstringDistinct",
+      "request": "launch",
+      "mainClass": "HCL.SmallestSubstringDistinct",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "LRU_Cache",
+      "request": "launch",
+      "mainClass": "implementations.LRU_Cache",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
       "name": "CircularQueue",
       "request": "launch",
       "mainClass": "DSA.src.queue.CircularQueue",

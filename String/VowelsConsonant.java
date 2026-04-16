@@ -9,7 +9,7 @@ public class VowelsConsonant {
             char ch = str.charAt(i);
             if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u')
             vowels++;
-            else if (ch >= 'a' && ch <= 'z')
+            else if (ch >= 'a' && ch <= 'z')    
             consonants++;
             else if (ch == ' ')
             whitespaces++;
@@ -17,7 +17,6 @@ public class VowelsConsonant {
         System.out.println("Vowels: " + vowels);
         System.out.println("Consonants: " + consonants);
         System.out.println("White spaces: " + whitespaces);
-
     }
     public static void main(String args[])
     {

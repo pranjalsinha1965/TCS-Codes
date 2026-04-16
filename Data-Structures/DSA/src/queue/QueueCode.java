@@ -6,7 +6,10 @@ public class QueueCode {
         queue.enqueue(20);
         queue.enqueue(5);
         queue.enqueue(99);
-        System.out.println(queue.dequeue());
+        queue.show();
+        queue.dequeue();
+        queue.show();
+        queue.enqueue(100);
         queue.show();
     }
 }
@@ -14,7 +17,7 @@ class MyQueue {
     private int front = 0;
     private int rear = -1;
     private int size = 0;
-    private int capacity = 4;
+    private int capacity = 10;
     private int[] arr = new int[capacity];
     public void enqueue(int data) {
         if (size == capacity) {

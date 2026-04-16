@@ -20,3 +20,19 @@ public class CharPattern1 {
         s.close();
     }
 }
+
+/* 
+
+10
+A A A A A A A A A A 
+A A A A A A A A A A 
+A A A A A A A A A A 
+A A A A A A A A A A 
+A A A A A A A A A A 
+A A A A A A A A A A 
+A A A A A A A A A A 
+A A A A A A A A A A 
+A A A A A A A A A A 
+A A A A A A A A A A 
+
+*/

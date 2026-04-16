@@ -33,10 +33,7 @@ public class QuickSort {
 		
 		return i+1;
 	}
-	
-	
 	public static void main(String[] args) {
-		
 //		int arr[] = {5,6,2,3,1,8,4};
 		int arr[] = {5,62,2,3,111,81,4};
 		
@@ -46,7 +43,5 @@ public class QuickSort {
 		{
 			System.out.print(num +" ");
 		}
-
 	}
-
 }

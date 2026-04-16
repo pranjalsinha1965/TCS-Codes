@@ -31,3 +31,39 @@ public class factorial {
 //    }
 // }
 // 
+
+// iterative solution
+// public class Main{
+//     public static int factorial(int X)
+//     {
+//         int ans = 1;
+//         for(int i=1; i<=X; i++)
+//         {
+//             asn *= i;
+//         }
+//         return ans;
+//     }
+//     public static void main(String[] args)
+//     {
+//         int X = 5;
+//         int result = factorial(X);
+//         System.out.println("The factorial of: " + X + " is: " + result);
+//     }
+// }
+
+// Recursive solution
+// public class Main{
+//     public static int factorial(int n)
+//     {
+//         if(n == 0)
+//         {
+//         return 1;
+//         }
+//         return n * factorial(n - 1);
+//     }
+//     public static void main(String[] args)
+//     {
+//         int n = 3;
+//         System.out.println(factorial(n));
+//     }
+// }
