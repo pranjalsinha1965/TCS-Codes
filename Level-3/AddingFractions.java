@@ -25,3 +25,24 @@ public class AddingFractions {
         System.out.println(num1 + "/" + den1 + " + " + num2 + "/" + den2 + " = " + num3 + "/" + den3);
     }
 }
+
+
+// /*You are required to complete this function*/
+// class GfG {
+//     void addFraction(int num1, int den1, int num2, int den2) {
+//         int gcd = _gcd(den1, den2);
+//         int lcm = (den1 * den2) / gcd;
+//         int numerator = (num1 * (lcm / den1))
+//                       + (num2 * (lcm / den2));
+//         int resultGcd = _gcd(numerator, lcm);
+//         numerator = numerator / resultGcd;
+//         lcm = lcm / resultGcd;
+//         System.out.println(numerator + "/" + lcm);
+//     }
+//     static int _gcd(int a, int b)
+//     {
+//         if(b == 0)
+//         return a;
+//         return _gcd(b, a%b); 
+//     }
+// }

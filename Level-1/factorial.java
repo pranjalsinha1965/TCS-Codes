@@ -8,7 +8,6 @@ public class factorial {
        }
        return X * isFactorial(X - 1); // Recursive approach
    }
-
    public static void main(String[] args) {
        int X = 5;
        int result = isFactorial(X);

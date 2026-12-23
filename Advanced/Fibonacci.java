@@ -13,7 +13,6 @@ public class Fibonacci {
         mat1[1][0] = z;
         mat1[1][1] = w;
     }
-
     static void matrixPower(int[][] mat1, int n)
     {
         if(n == 0 || n == 1) return;

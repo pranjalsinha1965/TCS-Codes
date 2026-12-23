@@ -1,5 +1,4 @@
 import java.util.Arrays;
-
 public class Array_Insertions{
 static void insertatbegin(int[] arr,int n,int value)
 {

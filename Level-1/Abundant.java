@@ -7,7 +7,7 @@ public class Abundant{
           sum += i;
         }
       }
-      sum-=n;
+      sum -= n;
       if (sum > n) {
         System.out.print("Abundant Number"); 
       } else {
@@ -15,3 +15,8 @@ public class Abundant{
       }
     }
   }
+
+  // A number n is said to be an Abundant Number if the sum of all 
+  // the proper divisors of the number denoted by sum(n) is greater 
+  // than the value of the number n. And the difference between 
+  // these two values is called abundance. 

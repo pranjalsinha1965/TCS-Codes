@@ -1,5 +1,5 @@
 package DSA.src.stack;
-public class StackCode {
+public class StackCode extends Stack {
 	public static void main(String[] args) {	
 		Stack nums = new Stack();
 		nums.pop();

@@ -18,3 +18,8 @@ public class Automorphic {
         }
       }     
 
+
+// An automorphic number is a number whose square ends in the 
+// same digits as the number itself. A number n is called 
+// automorphic if:
+

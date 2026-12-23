@@ -23,3 +23,19 @@ public class PalindromicNumberRange {
     }
 }    
 
+
+// class Solution{
+//     public boolean isPalindrome(int n)
+//     {
+//         long num = Math.abs((long) n);
+//         long reverse = 0;
+//         long temp = num;
+//         while (temp > 0)
+//         {
+//             long digit = temp % 10;
+//             reverse = reverse * 10 + digit; 
+//             temp = temp / 10; 
+//         }
+//         return num == reverse; 
+//     }
+// }

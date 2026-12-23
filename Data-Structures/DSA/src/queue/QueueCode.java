@@ -13,6 +13,7 @@ public class QueueCode {
         queue.show();
     }
 }
+
 class MyQueue {
     private int front = 0;
     private int rear = -1;
@@ -38,7 +39,6 @@ class MyQueue {
         size--;
         return data;
     }
-
     public void show() {
         if (size == 0) {
             System.out.println("Queue is empty");

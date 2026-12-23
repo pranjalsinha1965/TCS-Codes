@@ -3,7 +3,7 @@ public class Recursion {
         int result = fact(10);
         System.out.println(result);
         f1(5);  // Uncomment to test printing recursion
-    }
+    } 
     // Factorial using recursion
     public static int fact(int i) {
         if (i == 0)     

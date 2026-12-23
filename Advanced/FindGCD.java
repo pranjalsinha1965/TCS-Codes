@@ -7,7 +7,6 @@ public class FindGCD {
     {
         return (b == 0) ? a : gcd(b, a % b);
     }
-
     //Driver Code 
     public static void main(String[] args)
     {

@@ -3,6 +3,174 @@
   "configurations": [
     {
       "type": "java",
+      "name": "NonRepeatingCharacter",
+      "request": "launch",
+      "mainClass": "Important.NonRepeatingCharacter",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "Anagrams",
+      "request": "launch",
+      "mainClass": "Important.Anagrams",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "Factorial",
+      "request": "launch",
+      "mainClass": "Important.Factorial",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "Fibonacci",
+      "request": "launch",
+      "mainClass": "Important.Fibonacci",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "NumberPalindrome",
+      "request": "launch",
+      "mainClass": "Important.NumberPalindrome",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "CheckPalindrome",
+      "request": "launch",
+      "mainClass": "Important.CheckPalindrome",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "Reverse",
+      "request": "launch",
+      "mainClass": "Important.Reverse",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "IntegerSubstrings",
+      "request": "launch",
+      "mainClass": "Raghav_Bhaiya.Strings.IntegerSubstrings",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "substrings",
+      "request": "launch",
+      "mainClass": "Raghav_Bhaiya.Strings.substrings",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "RotatedSearch",
+      "request": "launch",
+      "mainClass": "Raghav_Bhaiya.Arrays.RotatedSearch",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "ProductExceptItself",
+      "request": "launch",
+      "mainClass": "Raghav_Bhaiya.Arrays.ProductExceptItself",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "RainWaterTrapping",
+      "request": "launch",
+      "mainClass": "Raghav_Bhaiya.Arrays.RainWaterTrapping",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "OperationArrays",
+      "request": "launch",
+      "mainClass": "OperationArrays",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "Armstrong",
+      "request": "launch",
+      "mainClass": "Armstrong",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "CallableVsRunnable",
+      "request": "launch",
+      "mainClass": "Advanced.CallableVsRunnable",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "RotateMatrix",
+      "request": "launch",
+      "mainClass": "Advanced.RotateMatrix",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "FindGCD",
+      "request": "launch",
+      "mainClass": "Advanced.FindGCD",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "BinarySearch",
+      "request": "launch",
+      "mainClass": "Advanced.BinarySearch",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "ReplaceZeroesWithOnes",
+      "request": "launch",
+      "mainClass": "ReplaceZeroesWithOnes",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "PerfectNumber",
+      "request": "launch",
+      "mainClass": "PerfectNumber",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "PrimeNumbers",
+      "request": "launch",
+      "mainClass": "PrimeNumbers",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "StringComparison",
+      "request": "launch",
+      "mainClass": "Advanced.StringComparison",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "BillPughSingleton",
+      "request": "launch",
+      "mainClass": "Advanced.BillPughSingleton",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
+      "name": "AnagramCheck",
+      "request": "launch",
+      "mainClass": "Advanced.AnagramCheck",
+      "projectName": "TCS-Codes_dccebba3"
+    },
+    {
+      "type": "java",
       "name": "Recursion",
       "request": "launch",
       "mainClass": "Recursion",

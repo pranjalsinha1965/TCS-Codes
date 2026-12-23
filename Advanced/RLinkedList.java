@@ -1,7 +1,5 @@
 package Advanced;
-
 // Reversing a Linked List 
-
 public class RLinkedList {
 
     static Node head;

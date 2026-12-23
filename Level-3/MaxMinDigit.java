@@ -21,3 +21,22 @@ public static void main(String[] args)
 	MinMax(n);
 }
 }
+
+// class Solution {
+//     public ArrayList<Integer> getMinMax(int[] arr) {
+//         // code Here
+//         int n = arr.length; 
+//         int d;
+//         int mini = Integer.MAX_VALUE;
+//         int maxi = Integer.MIN_VALUE;
+//         for(int num : arr)
+//         {
+//             mini = Math.min(mini, num);
+//             maxi = Math.max(maxi, num); 
+//         }
+//         ArrayList<Integer> resultantArray = new ArrayList<>();
+//         resultantArray.add(mini);
+//         resultantArray.add(maxi);
+//         return resultantArray; 
+//     }
+// }

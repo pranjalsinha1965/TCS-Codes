@@ -10,6 +10,7 @@ public class BinaryTree
 		// else if(data < root.data)
 		// 	root.left.data = data;
 	}
+
 	public Node insertRec(Node root, int data)
 	{
 		if(root==null)
@@ -21,10 +22,12 @@ public class BinaryTree
 	
 		return root;
 	}
+
 	public void inorder()
 	{
 		inorderRec(root);
 	}
+
 	public void inorderRec(Node root)
 	{
 		if(root != null)
@@ -34,10 +37,12 @@ public class BinaryTree
 			inorderRec(root.right);		
 		}
 	}
+
 	public void preorder()
 	{
 		preorderRec(root);
 	}
+
 	public void preorderRec(Node root)
 	{
 		if(root != null)
@@ -48,4 +53,5 @@ public class BinaryTree
 			
 		}
 	}	
+	
 }

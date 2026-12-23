@@ -1,10 +1,10 @@
 package DSA.src.linkedlist;
 public class LinkedList {
-    nNode head = null;
+    Node head = null;
     public void add(int data)
     {
-        nNode newNode = new nNode(data);
-        nNode current = new nNode(data);
+        Node newNode = new Node(data);
+        Node current = new Node(data);
         if(head == null)
         head = newNode;
         else {
@@ -15,7 +15,7 @@ public class LinkedList {
     }
     public void printValues()
     {
-        nNode current = head;
+        Node current = head;
         while(current != null)
         {
             System.out.println(current.data + " ");
@@ -25,13 +25,13 @@ public class LinkedList {
     }
     public void addFirst(int data)
     {
-        nNode newNode = new nNode(data);
+        Node newNode = new Node(data);
         newNode.next = head;
         head = newNode;
     }  
     public void delete(int data)
     {
-        nNode current = head;
+        Node current = head;
         while(current.next != null && current.next.data != data)
         {
             current = current.next;

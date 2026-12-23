@@ -14,7 +14,7 @@ public class RemoveCharacters   {
           int n = str.length();
           System.out.println("Resultant string:");
           System.out.println(solve(str, n));
-        }
-      }
+    }
+}
       
 // Remove special characters from the string "take12% *&u ^$#forward"

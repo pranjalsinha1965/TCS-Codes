@@ -6,7 +6,6 @@ public class CharPattern1 {
         Scanner s = new Scanner(System.in);
         int n = s.nextInt();
         int i = 1;
-
         while (i <= n) {
             int j = 1;
             while (j <= n) {
@@ -16,7 +15,6 @@ public class CharPattern1 {
             System.out.println();  // move to next line after each row
             i++;
         }
-
         s.close();
     }
 }

@@ -11,3 +11,4 @@ public class PalindromeCheck {
         System.out.println(isPalindrome(s)); // Output: 1
     }
 }
+

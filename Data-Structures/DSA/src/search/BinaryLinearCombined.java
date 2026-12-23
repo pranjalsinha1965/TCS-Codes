@@ -13,6 +13,7 @@ public class BinaryLinearCombined {
 		else
 			System.out.println("Element not found");
 	}
+
 	public static int linearSearch(int nums[], int target) {
 		int steps=0;
 		for(int i=0;i<nums.length;i++)
@@ -26,6 +27,7 @@ public class BinaryLinearCombined {
 		System.out.println("Steps taken by Linear: "+steps);
 		return -1;
 	}
+
 	public static int binarySearch(int[] nums, int target) {		
 		int steps=0;
 		int left=0;
@@ -48,6 +50,7 @@ public class BinaryLinearCombined {
 		System.out.println("Steps taken by binary: "+steps);
 		return -1;
 	}
+	
 	// Binary Recursive Function
 	public static int binarySearch(int[] nums, int target, int left, int right) {
 		// int steps=0;

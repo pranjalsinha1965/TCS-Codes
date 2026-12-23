@@ -1,10 +1,14 @@
 public class findNonRepeatingElements {
-    static void findNonRepeatingElement(int nums[]) {
+    static void findNonRepeatingElement(int nums[]) 
+    {
         boolean chk;
-        for (int i = 0; i < nums.length; i++) {
+        for (int i = 0; i < nums.length; i++) 
+        {
             chk = false;
-            for (int j = 0; j < nums.length; j++) {
-                if (i != j && nums[i] == nums[j]) {
+            for (int j = 0; j < nums.length; j++) 
+            {
+                if (i != j && nums[i] == nums[j]) 
+                {
                     chk = true;
                     break;
                 }
@@ -23,7 +27,7 @@ public class findNonRepeatingElements {
 // In the coming codes we will see how code is optimized using hashmaps 
 
 // import java.util.*;
-// public class Main{
+// public class Main {
 //     public void findNonRepeatingElement(int[] nums)
 //     {
 //         Map<Integer, Integer> hashMap = new HashMap<>();

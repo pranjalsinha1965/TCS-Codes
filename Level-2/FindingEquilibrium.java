@@ -1,4 +1,4 @@
-class FindingEquilibrium {
+public class FindingEquilibrium {
   public static int findEquilibriumIdx(int nums[], int n) {
     int leftSum, rightSum;
     for (int i = 0; i < n; i++) {

@@ -18,7 +18,7 @@ public class Permutations {
 }
 
 // import java.util.*;
-// class Solution{
+// class Solution {
 //     private void backtrack(int[] nums, boolean[] used, List<Integer> current, List<List<Integer>> result)
 //     {
 //         if(current.size() == nums.length)

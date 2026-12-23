@@ -15,7 +15,6 @@ public class ReplaceZeroesWithOnes {
         }
         return ans;
     }
-
     public static void main(String[] args) {
         int n = 204;
         int result = replaceZeroesWithOnes(n);

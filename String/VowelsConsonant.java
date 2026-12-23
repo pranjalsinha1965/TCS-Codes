@@ -2,9 +2,10 @@ package String;
 public class VowelsConsonant {
     public static void solve(String str, int length)
     {
+        int n = str.length(); 
         int vowels = 0, consonants = 0, whitespaces = 0;
         str = str.toLowerCase();
-        for(int i=0; i<length; i++)
+        for(int i=0; i<n; i++)
         {
             char ch = str.charAt(i);
             if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u')
@@ -23,6 +24,5 @@ public class VowelsConsonant {
         String str = "Take you forward is really awesome";
         int length = str.length();
         solve(str, length);
-
     }
 }

@@ -5,7 +5,7 @@ public class RemoveSpaces {
       for (int i = 0; i < str.length; i++)
         if (str[i] != ' ') {
           str[count] = str[i];
-          count++;
+          count++; 
         }
       return count;
     }

@@ -9,6 +9,7 @@ public class Power {
         }
     }
 
+
 // public class Solution{
 //     private double power(double x, long n)
 //     {

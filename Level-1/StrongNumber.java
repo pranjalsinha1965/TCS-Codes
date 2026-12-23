@@ -10,7 +10,6 @@ public class StrongNumber {
         //Function to compute sum of factorials
         static int Strong_No(int num) {
            int sum = 0;
-     
            //Extract all the digits from num
            while (num > 0) {
               int digit = num % 10;
@@ -33,3 +32,31 @@ public class StrongNumber {
            }
         }
      }
+
+// Strong Numbers are the numbers whose sum of factorial 
+// of digits is equal to the original number. Given a number, 
+// the task is to check if it is a Strong Number or not.
+
+// class Solution{
+//    public boolean isStrong(int num)
+//    {
+//       int sum = 0;
+//       int original = num;
+//       while(num > 0)
+//       {
+//          int digit = num % 10;
+//          sum += fact(digit);
+//          num /= 10; 
+//       }
+//       return sum == original; 
+//    }
+//    static int fact(int n)
+//    {
+//       int fact = 1; 
+//       for(int i=1; i<=n; i++)
+//       {
+//          fact = fact * i; 
+//       }
+//       return fact; 
+//    }
+// }

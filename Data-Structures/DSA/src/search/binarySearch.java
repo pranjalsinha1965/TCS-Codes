@@ -5,7 +5,7 @@ public class binarySearch {
        {
         if(left <= right)
         {
-            int mid = (left + right) / 2;
+            int mid = left + (right - left) / 2;
             if(nums[mid] == target)
             return mid;
             else if(nums[mid] < target)
@@ -19,7 +19,7 @@ public class binarySearch {
        {
         int[] nums = {10, 20, 30, 40, 55};
         int target = 20;
-        int result = binarySearchCode(nums, target, 0, -1);
+        int result = binarySearchCode(nums, target, 0, nums.length - 1);
         System.out.println(result);
        }
 }

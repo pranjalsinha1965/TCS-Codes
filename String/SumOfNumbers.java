@@ -15,7 +15,7 @@ public class SumOfNumbers {
         return sum + Integer.parseInt(tempSum);
  }
  public static void main(String[] args) {
-
+       
         String str = "1bc268";
         System.out.print("Sum: ");
         System.out.println(findSum(str));
